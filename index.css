@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+.App {
+  background-color: #333;
+  min-height: 100vh;
+  position: absolute;
+  width: 100%;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  font-weight: 100;
+}
+
+label,
+.label {
+  color: aliceblue;
+}
+
+.heading {
+  margin: 0;
+  text-align: left;
+  color: burlywood;
+  padding: 10px;
+  width: 40%;
+  cursor: pointer;
+}
+
+.data-source-title {
+  min-width: 20%;
+  padding: 10px;
+  line-height: 30px;
+  text-align: center;
+}
+
+.card-corner {
+  border-radius: 5px;
+}
+
+.row {
+  display: flex;
+}
+
+.left-item {
+  float: left !important;
+}
+
+.right-item {
+  float: right !important;
+}
+
+.copyright {
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  text-align: right;
+  padding-right: 20px;
+}
+
+/* For mobile phones: */
+
+[class*="col-"] {
+  width: 100%;
+  float: left;
+  padding: 10px;
+}
+
+@media only screen and (min-width: 768px) {
+  /* For desktop: */
+  .col-1 {
+    width: 8.33%;
+  }
+
+  .col-2 {
+    width: 16.66%;
+  }
+
+  .col-3 {
+    width: 25%;
+  }
+
+  .col-4 {
+    width: 33.33%;
+  }
+
+  .col-5 {
+    width: 41.66%;
+  }
+
+  .col-6 {
+    width: 50%;
+  }
+
+  .col-7 {
+    width: 58.33%;
+  }
+
+  .col-8 {
+    width: 66.66%;
+  }
+
+  .col-9 {
+    width: 75%;
+  }
+
+  .col-10 {
+    width: 83.33%;
+  }
+
+  .col-11 {
+    width: 91.66%;
+  }
+
+  .col-12 {
+    width: 100%;
+  }
+
+  .form-container {
+    width: 40%;
+    margin: auto;
+  }
+}
